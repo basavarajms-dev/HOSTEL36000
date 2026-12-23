@@ -1,0 +1,21 @@
+HOSTEL 360 — MONGODB CONNECTION (ONE-TIME)
+
+The new project uses MongoDB only. It does not connect to MySQL.
+
+RECOMMENDED: MONGODB ATLAS
+1. Open https://www.mongodb.com/cloud/atlas and sign in.
+2. Create a cluster and a database user (save the database user's password privately).
+3. In Network Access, allow your current IP address.
+4. Choose Connect > Drivers and copy the connection URI.
+5. In the extracted project folder, open the root .env file.
+6. Replace the MONGODB_URI value with your Atlas URI. Keep MONGODB_DB=hostel360.
+7. Save .env. Do not send it to anyone or upload it to GitHub.
+8. Run START-HOSTEL360.bat. Verify http://127.0.0.1:8000/api/health/.
+
+LOCAL OPTION
+Install MongoDB Community Server for Windows with the MongoD service enabled.
+Keep this setting in root .env:
+MONGODB_URI=mongodb://127.0.0.1:27017
+MONGODB_DB=hostel360
+
+No SQL script, Workbench, Django migrate or MySQL password is used.

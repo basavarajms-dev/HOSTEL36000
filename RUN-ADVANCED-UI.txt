@@ -1,0 +1,23 @@
+HOSTEL 360 — FRESH ADVANCED UI BUILD
+
+FIRST TIME
+1. Extract this ZIP.
+2. Open the inner HOSTEL360-Mini-Project folder in VS Code.
+3. Run setup-backend-windows.bat once.
+4. The setup creates the root .env and frontend/.env files if missing.
+5. For local MongoDB Community Server, keep MONGODB_URI=mongodb://127.0.0.1:27017 in the root .env.
+6. Run START-HOSTEL360.bat.
+
+EVERYDAY START
+1. Make sure MongoDB Server is running.
+2. Run START-HOSTEL360.bat from this folder.
+3. Keep both API and frontend terminal windows open.
+
+URLS
+Frontend:  http://127.0.0.1:5190
+API:       http://127.0.0.1:8000/api
+Health:    http://127.0.0.1:8000/api/health/
+API docs:  http://127.0.0.1:8000/docs
+
+The Vite server is pinned to port 5190 (strictPort) so it will not silently
+open on an old port. If port 5190 is occupied, stop the older frontend.
